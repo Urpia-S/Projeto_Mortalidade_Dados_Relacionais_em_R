@@ -1,0 +1,268 @@
+NO_UF,sexo_tratado,raca_cor_tratada,escolaridade_tratada,n_obitos,pct_uf
+Bahia,Homem,Branca,Fundamental I,2381,2.43
+Bahia,Homem,Branca,Sem escolaridade,1820,1.86
+Bahia,Homem,Branca,Médio,1548,1.58
+Bahia,Homem,Branca,Ignorado,1150,1.17
+Bahia,Homem,Branca,Fundamental II,1112,1.14
+Bahia,Homem,Branca,Superior completo,645,0.66
+Bahia,Homem,Branca,Não informado,498,0.51
+Bahia,Homem,Branca,Superior incompleto,107,0.11
+Bahia,Homem,Branca,1 a 3 anos,30,0.03
+Bahia,Homem,Branca,4 a 7 anos,13,0.01
+Bahia,Homem,Branca,8 a 11 anos,5,0.01
+Bahia,Homem,Branca,12 anos e mais,2,0
+Bahia,Homem,Negra,Fundamental I,11703,11.95
+Bahia,Homem,Negra,Sem escolaridade,8652,8.83
+Bahia,Homem,Negra,Fundamental II,7432,7.59
+Bahia,Homem,Negra,Ignorado,5868,5.99
+Bahia,Homem,Negra,Médio,5556,5.67
+Bahia,Homem,Negra,Não informado,2497,2.55
+Bahia,Homem,Negra,Superior completo,748,0.76
+Bahia,Homem,Negra,Superior incompleto,229,0.23
+Bahia,Homem,Negra,1 a 3 anos,101,0.1
+Bahia,Homem,Negra,4 a 7 anos,58,0.06
+Bahia,Homem,Negra,8 a 11 anos,18,0.02
+Bahia,Homem,Negra,12 anos e mais,14,0.01
+Bahia,Homem,Não declarado/ignorado,Não informado,1659,1.69
+Bahia,Homem,Não declarado/ignorado,Ignorado,355,0.36
+Bahia,Homem,Não declarado/ignorado,Fundamental I,329,0.34
+Bahia,Homem,Não declarado/ignorado,Sem escolaridade,272,0.28
+Bahia,Homem,Não declarado/ignorado,Fundamental II,160,0.16
+Bahia,Homem,Não declarado/ignorado,Médio,150,0.15
+Bahia,Homem,Não declarado/ignorado,Superior completo,30,0.03
+Bahia,Homem,Não declarado/ignorado,Superior incompleto,3,0
+Bahia,Homem,Não declarado/ignorado,12 anos e mais,2,0
+Bahia,Homem,Não declarado/ignorado,1 a 3 anos,1,0
+Bahia,Homem,Outras,Fundamental I,79,0.08
+Bahia,Homem,Outras,Sem escolaridade,74,0.08
+Bahia,Homem,Outras,Ignorado,62,0.06
+Bahia,Homem,Outras,Fundamental II,37,0.04
+Bahia,Homem,Outras,Médio,28,0.03
+Bahia,Homem,Outras,Não informado,24,0.02
+Bahia,Homem,Outras,Superior completo,3,0
+Bahia,Homem,Outras,Superior incompleto,2,0
+Bahia,Homem,Outras,1 a 3 anos,1,0
+Bahia,Homem,Outras,8 a 11 anos,1,0
+Bahia,Ignorado,Branca,Fundamental I,2,0
+Bahia,Ignorado,Branca,Não informado,2,0
+Bahia,Ignorado,Negra,Não informado,20,0.02
+Bahia,Ignorado,Negra,Ignorado,3,0
+Bahia,Ignorado,Não declarado/ignorado,Não informado,96,0.1
+Bahia,Ignorado,Não declarado/ignorado,Ignorado,1,0
+Bahia,Ignorado,Outras,Ignorado,1,0
+Bahia,Mulher,Branca,Sem escolaridade,2509,2.56
+Bahia,Mulher,Branca,Fundamental I,2403,2.45
+Bahia,Mulher,Branca,Médio,1502,1.53
+Bahia,Mulher,Branca,Ignorado,1145,1.17
+Bahia,Mulher,Branca,Fundamental II,966,0.99
+Bahia,Mulher,Branca,Superior completo,691,0.71
+Bahia,Mulher,Branca,Não informado,552,0.56
+Bahia,Mulher,Branca,Superior incompleto,72,0.07
+Bahia,Mulher,Branca,1 a 3 anos,25,0.03
+Bahia,Mulher,Branca,4 a 7 anos,15,0.02
+Bahia,Mulher,Branca,12 anos e mais,12,0.01
+Bahia,Mulher,Branca,8 a 11 anos,6,0.01
+Bahia,Mulher,Negra,Sem escolaridade,8816,9
+Bahia,Mulher,Negra,Fundamental I,7287,7.44
+Bahia,Mulher,Negra,Ignorado,3699,3.78
+Bahia,Mulher,Negra,Médio,3609,3.69
+Bahia,Mulher,Negra,Fundamental II,3451,3.52
+Bahia,Mulher,Negra,Não informado,1793,1.83
+Bahia,Mulher,Negra,Superior completo,789,0.81
+Bahia,Mulher,Negra,Superior incompleto,148,0.15
+Bahia,Mulher,Negra,1 a 3 anos,69,0.07
+Bahia,Mulher,Negra,4 a 7 anos,29,0.03
+Bahia,Mulher,Negra,8 a 11 anos,19,0.02
+Bahia,Mulher,Negra,12 anos e mais,5,0.01
+Bahia,Mulher,Não declarado/ignorado,Não informado,1386,1.42
+Bahia,Mulher,Não declarado/ignorado,Sem escolaridade,300,0.31
+Bahia,Mulher,Não declarado/ignorado,Ignorado,258,0.26
+Bahia,Mulher,Não declarado/ignorado,Fundamental I,249,0.25
+Bahia,Mulher,Não declarado/ignorado,Médio,133,0.14
+Bahia,Mulher,Não declarado/ignorado,Fundamental II,101,0.1
+Bahia,Mulher,Não declarado/ignorado,Superior completo,48,0.05
+Bahia,Mulher,Não declarado/ignorado,Superior incompleto,5,0.01
+Bahia,Mulher,Não declarado/ignorado,1 a 3 anos,2,0
+Bahia,Mulher,Não declarado/ignorado,4 a 7 anos,1,0
+Bahia,Mulher,Outras,Sem escolaridade,76,0.08
+Bahia,Mulher,Outras,Fundamental I,50,0.05
+Bahia,Mulher,Outras,Ignorado,45,0.05
+Bahia,Mulher,Outras,Fundamental II,36,0.04
+Bahia,Mulher,Outras,Não informado,21,0.02
+Bahia,Mulher,Outras,Médio,15,0.02
+Bahia,Mulher,Outras,Superior completo,7,0.01
+Bahia,Mulher,Outras,Superior incompleto,1,0
+Santa Catarina,Homem,Branca,Fundamental I,9493,20.31
+Santa Catarina,Homem,Branca,Fundamental II,3993,8.54
+Santa Catarina,Homem,Branca,Médio,3572,7.64
+Santa Catarina,Homem,Branca,Superior completo,1327,2.84
+Santa Catarina,Homem,Branca,Ignorado,1288,2.76
+Santa Catarina,Homem,Branca,Sem escolaridade,1143,2.45
+Santa Catarina,Homem,Branca,Não informado,920,1.97
+Santa Catarina,Homem,Branca,Superior incompleto,352,0.75
+Santa Catarina,Homem,Branca,1 a 3 anos,1,0
+Santa Catarina,Homem,Branca,12 anos e mais,1,0
+Santa Catarina,Homem,Negra,Fundamental I,990,2.12
+Santa Catarina,Homem,Negra,Fundamental II,638,1.36
+Santa Catarina,Homem,Negra,Médio,401,0.86
+Santa Catarina,Homem,Negra,Ignorado,223,0.48
+Santa Catarina,Homem,Negra,Sem escolaridade,213,0.46
+Santa Catarina,Homem,Negra,Não informado,112,0.24
+Santa Catarina,Homem,Negra,Superior completo,67,0.14
+Santa Catarina,Homem,Negra,Superior incompleto,28,0.06
+Santa Catarina,Homem,Não declarado/ignorado,Não informado,412,0.88
+Santa Catarina,Homem,Não declarado/ignorado,Fundamental I,62,0.13
+Santa Catarina,Homem,Não declarado/ignorado,Fundamental II,28,0.06
+Santa Catarina,Homem,Não declarado/ignorado,Médio,18,0.04
+Santa Catarina,Homem,Não declarado/ignorado,Ignorado,15,0.03
+Santa Catarina,Homem,Não declarado/ignorado,Superior completo,11,0.02
+Santa Catarina,Homem,Não declarado/ignorado,Sem escolaridade,9,0.02
+Santa Catarina,Homem,Não declarado/ignorado,Superior incompleto,2,0
+Santa Catarina,Homem,Outras,Fundamental I,31,0.07
+Santa Catarina,Homem,Outras,Ignorado,20,0.04
+Santa Catarina,Homem,Outras,Médio,19,0.04
+Santa Catarina,Homem,Outras,Fundamental II,16,0.03
+Santa Catarina,Homem,Outras,Sem escolaridade,15,0.03
+Santa Catarina,Homem,Outras,Não informado,10,0.02
+Santa Catarina,Homem,Outras,Superior completo,10,0.02
+Santa Catarina,Homem,Outras,Superior incompleto,3,0.01
+Santa Catarina,Ignorado,Branca,Não informado,2,0
+Santa Catarina,Ignorado,Não declarado/ignorado,Não informado,21,0.04
+Santa Catarina,Ignorado,Não declarado/ignorado,Ignorado,1,0
+Santa Catarina,Mulher,Branca,Fundamental I,8981,19.21
+Santa Catarina,Mulher,Branca,Fundamental II,2756,5.9
+Santa Catarina,Mulher,Branca,Médio,2376,5.08
+Santa Catarina,Mulher,Branca,Sem escolaridade,1613,3.45
+Santa Catarina,Mulher,Branca,Superior completo,1119,2.39
+Santa Catarina,Mulher,Branca,Ignorado,1009,2.16
+Santa Catarina,Mulher,Branca,Não informado,731,1.56
+Santa Catarina,Mulher,Branca,Superior incompleto,202,0.43
+Santa Catarina,Mulher,Branca,12 anos e mais,2,0
+Santa Catarina,Mulher,Negra,Fundamental I,749,1.6
+Santa Catarina,Mulher,Negra,Fundamental II,356,0.76
+Santa Catarina,Mulher,Negra,Sem escolaridade,263,0.56
+Santa Catarina,Mulher,Negra,Médio,226,0.48
+Santa Catarina,Mulher,Negra,Ignorado,115,0.25
+Santa Catarina,Mulher,Negra,Não informado,91,0.19
+Santa Catarina,Mulher,Negra,Superior completo,63,0.13
+Santa Catarina,Mulher,Negra,Superior incompleto,19,0.04
+Santa Catarina,Mulher,Não declarado/ignorado,Não informado,395,0.84
+Santa Catarina,Mulher,Não declarado/ignorado,Fundamental I,48,0.1
+Santa Catarina,Mulher,Não declarado/ignorado,Ignorado,17,0.04
+Santa Catarina,Mulher,Não declarado/ignorado,Fundamental II,13,0.03
+Santa Catarina,Mulher,Não declarado/ignorado,Sem escolaridade,13,0.03
+Santa Catarina,Mulher,Não declarado/ignorado,Médio,12,0.03
+Santa Catarina,Mulher,Não declarado/ignorado,Superior completo,8,0.02
+Santa Catarina,Mulher,Não declarado/ignorado,Superior incompleto,2,0
+Santa Catarina,Mulher,Outras,Fundamental I,41,0.09
+Santa Catarina,Mulher,Outras,Ignorado,16,0.03
+Santa Catarina,Mulher,Outras,Sem escolaridade,13,0.03
+Santa Catarina,Mulher,Outras,Fundamental II,12,0.03
+Santa Catarina,Mulher,Outras,Superior completo,8,0.02
+Santa Catarina,Mulher,Outras,Médio,6,0.01
+Santa Catarina,Mulher,Outras,Não informado,3,0.01
+Santa Catarina,Mulher,Outras,Superior incompleto,1,0
+São Paulo,Homem,Branca,Fundamental I,36704,11.28
+São Paulo,Homem,Branca,Médio,22924,7.05
+São Paulo,Homem,Branca,Fundamental II,18463,5.68
+São Paulo,Homem,Branca,Ignorado,11582,3.56
+São Paulo,Homem,Branca,Superior completo,11397,3.5
+São Paulo,Homem,Branca,Sem escolaridade,5832,1.79
+São Paulo,Homem,Branca,Não informado,3960,1.22
+São Paulo,Homem,Branca,Superior incompleto,1977,0.61
+São Paulo,Homem,Branca,1 a 3 anos,80,0.02
+São Paulo,Homem,Branca,4 a 7 anos,65,0.02
+São Paulo,Homem,Branca,8 a 11 anos,22,0.01
+São Paulo,Homem,Branca,12 anos e mais,8,0
+São Paulo,Homem,Negra,Fundamental I,18252,5.61
+São Paulo,Homem,Negra,Fundamental II,11345,3.49
+São Paulo,Homem,Negra,Médio,9736,2.99
+São Paulo,Homem,Negra,Ignorado,5614,1.73
+São Paulo,Homem,Negra,Sem escolaridade,4575,1.41
+São Paulo,Homem,Negra,Não informado,1949,0.6
+São Paulo,Homem,Negra,Superior completo,1340,0.41
+São Paulo,Homem,Negra,Superior incompleto,465,0.14
+São Paulo,Homem,Negra,1 a 3 anos,23,0.01
+São Paulo,Homem,Negra,4 a 7 anos,9,0
+São Paulo,Homem,Negra,8 a 11 anos,9,0
+São Paulo,Homem,Negra,12 anos e mais,1,0
+São Paulo,Homem,Não declarado/ignorado,Não informado,2704,0.83
+São Paulo,Homem,Não declarado/ignorado,Ignorado,313,0.1
+São Paulo,Homem,Não declarado/ignorado,Fundamental I,292,0.09
+São Paulo,Homem,Não declarado/ignorado,Médio,199,0.06
+São Paulo,Homem,Não declarado/ignorado,Fundamental II,159,0.05
+São Paulo,Homem,Não declarado/ignorado,Superior completo,101,0.03
+São Paulo,Homem,Não declarado/ignorado,Sem escolaridade,65,0.02
+São Paulo,Homem,Não declarado/ignorado,Superior incompleto,18,0.01
+São Paulo,Homem,Não declarado/ignorado,1 a 3 anos,3,0
+São Paulo,Homem,Não declarado/ignorado,4 a 7 anos,3,0
+São Paulo,Homem,Não declarado/ignorado,8 a 11 anos,1,0
+São Paulo,Homem,Outras,Médio,671,0.21
+São Paulo,Homem,Outras,Fundamental I,652,0.2
+São Paulo,Homem,Outras,Superior completo,527,0.16
+São Paulo,Homem,Outras,Fundamental II,311,0.1
+São Paulo,Homem,Outras,Ignorado,163,0.05
+São Paulo,Homem,Outras,Superior incompleto,92,0.03
+São Paulo,Homem,Outras,Sem escolaridade,84,0.03
+São Paulo,Homem,Outras,Não informado,62,0.02
+São Paulo,Homem,Outras,1 a 3 anos,3,0
+São Paulo,Homem,Outras,4 a 7 anos,1,0
+São Paulo,Homem,Outras,8 a 11 anos,1,0
+São Paulo,Ignorado,Branca,Não informado,19,0.01
+São Paulo,Ignorado,Branca,Fundamental I,3,0
+São Paulo,Ignorado,Branca,Ignorado,2,0
+São Paulo,Ignorado,Branca,Fundamental II,1,0
+São Paulo,Ignorado,Branca,Sem escolaridade,1,0
+São Paulo,Ignorado,Branca,Superior completo,1,0
+São Paulo,Ignorado,Negra,Não informado,10,0
+São Paulo,Ignorado,Negra,Ignorado,2,0
+São Paulo,Ignorado,Negra,Sem escolaridade,1,0
+São Paulo,Ignorado,Não declarado/ignorado,Não informado,134,0.04
+São Paulo,Ignorado,Não declarado/ignorado,Ignorado,14,0
+São Paulo,Ignorado,Não declarado/ignorado,Sem escolaridade,1,0
+São Paulo,Ignorado,Outras,Ignorado,1,0
+São Paulo,Ignorado,Outras,Médio,1,0
+São Paulo,Ignorado,Outras,Superior completo,1,0
+São Paulo,Mulher,Branca,Fundamental I,41831,12.86
+São Paulo,Mulher,Branca,Médio,16790,5.16
+São Paulo,Mulher,Branca,Fundamental II,14396,4.43
+São Paulo,Mulher,Branca,Sem escolaridade,11850,3.64
+São Paulo,Mulher,Branca,Ignorado,9735,2.99
+São Paulo,Mulher,Branca,Superior completo,9359,2.88
+São Paulo,Mulher,Branca,Não informado,3414,1.05
+São Paulo,Mulher,Branca,Superior incompleto,1113,0.34
+São Paulo,Mulher,Branca,1 a 3 anos,69,0.02
+São Paulo,Mulher,Branca,4 a 7 anos,33,0.01
+São Paulo,Mulher,Branca,12 anos e mais,15,0
+São Paulo,Mulher,Branca,8 a 11 anos,13,0
+São Paulo,Mulher,Negra,Fundamental I,13675,4.2
+São Paulo,Mulher,Negra,Sem escolaridade,6299,1.94
+São Paulo,Mulher,Negra,Fundamental II,6227,1.91
+São Paulo,Mulher,Negra,Médio,5652,1.74
+São Paulo,Mulher,Negra,Ignorado,3349,1.03
+São Paulo,Mulher,Negra,Não informado,1444,0.44
+São Paulo,Mulher,Negra,Superior completo,1207,0.37
+São Paulo,Mulher,Negra,Superior incompleto,281,0.09
+São Paulo,Mulher,Negra,1 a 3 anos,13,0
+São Paulo,Mulher,Negra,4 a 7 anos,8,0
+São Paulo,Mulher,Negra,8 a 11 anos,3,0
+São Paulo,Mulher,Negra,12 anos e mais,2,0
+São Paulo,Mulher,Não declarado/ignorado,Não informado,2354,0.72
+São Paulo,Mulher,Não declarado/ignorado,Fundamental I,312,0.1
+São Paulo,Mulher,Não declarado/ignorado,Ignorado,212,0.07
+São Paulo,Mulher,Não declarado/ignorado,Médio,157,0.05
+São Paulo,Mulher,Não declarado/ignorado,Fundamental II,126,0.04
+São Paulo,Mulher,Não declarado/ignorado,Superior completo,98,0.03
+São Paulo,Mulher,Não declarado/ignorado,Sem escolaridade,96,0.03
+São Paulo,Mulher,Não declarado/ignorado,Superior incompleto,8,0
+São Paulo,Mulher,Não declarado/ignorado,12 anos e mais,1,0
+São Paulo,Mulher,Outras,Fundamental I,849,0.26
+São Paulo,Mulher,Outras,Médio,408,0.13
+São Paulo,Mulher,Outras,Fundamental II,302,0.09
+São Paulo,Mulher,Outras,Superior completo,250,0.08
+São Paulo,Mulher,Outras,Sem escolaridade,145,0.04
+São Paulo,Mulher,Outras,Ignorado,142,0.04
+São Paulo,Mulher,Outras,Não informado,56,0.02
+São Paulo,Mulher,Outras,Superior incompleto,37,0.01
+São Paulo,Mulher,Outras,1 a 3 anos,3,0
+São Paulo,Mulher,Outras,4 a 7 anos,1,0

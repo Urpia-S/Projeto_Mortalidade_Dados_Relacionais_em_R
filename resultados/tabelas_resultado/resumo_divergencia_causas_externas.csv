@@ -1,0 +1,12 @@
+NO_UF,divergencia_cid_circ,n_registros,pct_uf
+Bahia,Sem evidência nos dois critérios,85413,87.22
+Bahia,CID externo e CIRCOBITO não natural,10766,10.99
+Bahia,CID externo sem CIRCOBITO não natural,1747,1.78
+Bahia,CIRCOBITO não natural sem CID externo,4,0
+Santa Catarina,Sem evidência nos dois critérios,42169,90.21
+Santa Catarina,CID externo e CIRCOBITO não natural,4200,8.98
+Santa Catarina,CID externo sem CIRCOBITO não natural,377,0.81
+São Paulo,Sem evidência nos dois critérios,302349,92.95
+São Paulo,CID externo e CIRCOBITO não natural,15473,4.76
+São Paulo,CID externo sem CIRCOBITO não natural,7460,2.29
+São Paulo,CIRCOBITO não natural sem CID externo,2,0

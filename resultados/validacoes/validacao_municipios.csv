@@ -1,0 +1,3 @@
+tipo_municipio,variavel_codigo_sim,variavel_chave_usada,total_registros,registros_com_codigo,registros_pareados,registros_sem_pareamento,registros_sem_codigo,pct_pareados,pct_sem_pareamento,pct_sem_codigo,status_pareamento
+Ocorrência,CODMUNOCOR,CODMUNOCOR_6,469960,469960,469956,4,0,100,0,0,Falha parcial: há códigos não encontrados na tabela de municípios
+Residência,CODMUNRES,CODMUNRES_6,469960,469960,469321,639,0,99.86,0.14,0,Falha parcial: há códigos não encontrados na tabela de municípios

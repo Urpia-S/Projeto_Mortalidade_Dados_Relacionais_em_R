@@ -1,0 +1,35 @@
+NO_UF,sexo_tratado,raca_cor_tratada,n_obitos,pct_uf
+Bahia,Homem,Negra,42876,43.78
+Bahia,Homem,Branca,9311,9.51
+Bahia,Homem,Não declarado/ignorado,2961,3.02
+Bahia,Homem,Outras,311,0.32
+Bahia,Ignorado,Não declarado/ignorado,97,0.1
+Bahia,Ignorado,Negra,23,0.02
+Bahia,Ignorado,Branca,4,0
+Bahia,Ignorado,Outras,1,0
+Bahia,Mulher,Negra,29714,30.34
+Bahia,Mulher,Branca,9898,10.11
+Bahia,Mulher,Não declarado/ignorado,2483,2.54
+Bahia,Mulher,Outras,251,0.26
+Santa Catarina,Homem,Branca,22090,47.26
+Santa Catarina,Homem,Negra,2672,5.72
+Santa Catarina,Homem,Não declarado/ignorado,557,1.19
+Santa Catarina,Homem,Outras,124,0.27
+Santa Catarina,Ignorado,Não declarado/ignorado,22,0.05
+Santa Catarina,Ignorado,Branca,2,0
+Santa Catarina,Mulher,Branca,18789,40.19
+Santa Catarina,Mulher,Negra,1882,4.03
+Santa Catarina,Mulher,Não declarado/ignorado,508,1.09
+Santa Catarina,Mulher,Outras,100,0.21
+São Paulo,Homem,Branca,113014,34.74
+São Paulo,Homem,Negra,53318,16.39
+São Paulo,Homem,Não declarado/ignorado,3858,1.19
+São Paulo,Homem,Outras,2567,0.79
+São Paulo,Ignorado,Não declarado/ignorado,149,0.05
+São Paulo,Ignorado,Branca,27,0.01
+São Paulo,Ignorado,Negra,13,0
+São Paulo,Ignorado,Outras,3,0
+São Paulo,Mulher,Branca,108618,33.39
+São Paulo,Mulher,Negra,38160,11.73
+São Paulo,Mulher,Não declarado/ignorado,3364,1.03
+São Paulo,Mulher,Outras,2193,0.67

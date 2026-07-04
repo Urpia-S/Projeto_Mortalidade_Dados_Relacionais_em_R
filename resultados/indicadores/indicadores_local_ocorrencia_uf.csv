@@ -1,0 +1,19 @@
+NO_UF,local_ocorrencia_tratado,n_obitos,pct_uf
+Bahia,Hospital,57261,58.47
+Bahia,Domicílio,24517,25.04
+Bahia,Outros estabelecimentos de saúde,7115,7.27
+Bahia,Via pública,4786,4.89
+Bahia,Outros,4122,4.21
+Bahia,Ignorado,129,0.13
+Santa Catarina,Hospital,32622,69.79
+Santa Catarina,Domicílio,9601,20.54
+Santa Catarina,Outros,1868,4
+Santa Catarina,Via pública,1358,2.91
+Santa Catarina,Outros estabelecimentos de saúde,1276,2.73
+Santa Catarina,Ignorado,21,0.04
+São Paulo,Hospital,232584,71.5
+São Paulo,Domicílio,53130,16.33
+São Paulo,Outros estabelecimentos de saúde,24737,7.6
+São Paulo,Outros,8526,2.62
+São Paulo,Via pública,6239,1.92
+São Paulo,Ignorado,68,0.02

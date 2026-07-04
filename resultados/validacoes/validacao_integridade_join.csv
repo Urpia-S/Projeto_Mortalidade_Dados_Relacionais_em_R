@@ -1,0 +1,2 @@
+etapa,linhas_antes_join,linhas_depois_join,diferenca_linhas,status
+Pareamento com municipios_ibge.csv,469960,469960,0,Sucesso: join preservou o número de linhas

@@ -1,0 +1,87 @@
+variavel,classe_importada,n_ausentes,pct_ausentes,n_distintos,tipo_esperado_dicionario,categoria_dicionario
+contador,character,0,0,469960,NA,NA
+ORIGEM,character,0,0,1,Fac,1=Oracle; 2=Banco estadual diponibilizado via FTP; 3=Banco SEADE; 9=Ignorado
+TIPOBITO,character,0,0,2,Fac,1=Fetal; 2=Não Fetal
+DTOBITO,character,0,0,365,Date,NA
+HORAOBITO,character,15238,3.24,1441,Char,0=0
+NATURAL,character,7657,1.63,141,Char,NA
+CODMUNNATU,character,15998,3.4,4710,Char,NA
+DTNASC,character,8312,1.77,35262,Date,NA
+IDADE,character,7663,1.63,243,Char,9=ignorado
+SEXO,character,0,0,3,Fac,1=Homem; 2=Mulher; 0=Ignorado; 9=Ignorado
+RACACOR,character,13999,2.98,5,Fac,1=Branca; 2=Preta; 3=Amarela; 4=Parda; 5=Indígena
+ESTCIV,character,23698,5.04,6,Fac,1=Solteiro; 2=Casado; 3=Viúvo; 4=Separado judicialmente/divorciado; 5=União estável; 9=Ignorado
+ESC,character,27351,5.82,6,Fac,1=Nenhuma; 2=de 1 a 3 anos; 3=de 4 a 7 anos; 4=de 8 a 11 anos; 5=12 anos e mais; 9=Ignorado
+ESC2010,character,28811,6.13,7,Fac,0=Sem escolaridade; 1=Fundamental I ; 2=Fundamental II ; 3=Médio ; 4=Superior incompleto; 5=Superior completo; 9=Ignorado
+SERIESCFAL,character,313108,66.62,8,Char,NA
+OCUP,character,66588,14.17,1795,Char,NA
+CODMUNRES,character,0,0,2474,Char,NA
+LOCOCOR,character,0,0,6,Fac,1=hospital; 2=outros estabelecimentos de saúde; 3=domicílio; 4=via pública; 5=outros; 6=aldeia indígena; 9=ignorado
+CODESTAB,character,114365,24.34,3491,Char,NA
+CODMUNOCOR,character,0,0,1357,Char,NA
+IDADEMAE,character,455114,96.84,43,Num,NA
+ESCMAE,character,455365,96.89,6,Fac,1=Nenhuma; 2=de 1 a 3 anos; 3=de 4 a 7 anos; 4=de 8 a 11 anos; 5=12 anos e mais; 9=Ignorado
+ESCMAE2010,character,455429,96.91,7,Fac,0=Sem escolaridade; 1=Fundamental I ; 2=Fundamental II ; 3=Médio ; 4=Superior incompleto; 5=Superior completo; 9=Ignorado
+SERIESCMAE,character,463850,98.7,8,Char,NA
+OCUPMAE,character,457160,97.28,451,Char,NA
+QTDFILVIVO,character,454938,96.8,19,Num,9=NA
+QTDFILMORT,character,455281,96.88,16,Num,9=NA
+GRAVIDEZ,character,454483,96.71,4,Fac,1=única; 2=dupla; 3=tripla e mais; 9=ignorada
+SEMAGESTAC,character,454875,96.79,44,Fac,9=igonorado
+GESTACAO,character,455208,96.86,6,Fac,1=Menos de 22 semanas; 2=22 a 27 semanas; 3=28 a 31 semanas; 4=32 a 36 semanas; 5=37 a 41 semanas; 6=42 e + semanas
+PARTO,character,454541,96.72,3,Fac,1=vaginal; 2=cesáreo; 9=ignorado
+OBITOPARTO,character,454650,96.74,4,Fac,1=antes; 2=durante; 3=depois; 9=Ignorado
+PESO,character,455228,96.87,2060,Num,NA
+TPMORTEOCO,character,442763,94.21,7,Fac,1=na gravidez; 2=no parto; 3=no abortamento; 4=até 42 dias após o término do parto; 5=de 43 dias a 1 ano após o término da gestação ; 8=não ocorreu nestes períodos; 9=ignorado
+OBITOGRAV,character,442683,94.2,3,Fac,1=sim; 2=não; 9=ignorado
+OBITOPUERP,character,442689,94.2,4,Fac,"1=Sim, até 42 dias após o parto; 2=Sim, de 43 dias a 1 ano; 3=Não; 9=Ignorado"
+ASSISTMED,character,159425,33.92,3,Fac,1=sim; 2=não; 9=ignorado
+EXAME,character,469391,99.88,3,Fac,1=sim; 2=não; 9=ignorado
+CIRURGIA,character,469428,99.89,3,Fac,1=sim; 2=não; 9=ignorado
+NECROPSIA,character,138400,29.45,3,Fac,1=sim; 2=não; 9=ignorado
+LINHAA,character,8923,1.9,5294,Char,NA
+LINHAB,character,109976,23.4,8045,Char,NA
+LINHAC,character,257161,54.72,7127,Char,NA
+LINHAD,character,384759,81.87,5505,Char,NA
+LINHAII,character,262431,55.84,36084,Char,NA
+CAUSABAS,character,0,0,4146,Char,NA
+CB_PRE,character,469960,100,0,Char,NA
+COMUNSVOIM,character,371957,79.15,176,Char,NA
+DTATESTADO,character,1043,0.22,367,Date,NA
+CIRCOBITO,character,430025,91.5,5,Fac,1=acidente; 2=suicídio; 3=homicídio; 4=outros; 9=ignorado
+ACIDTRAB,character,456190,97.07,3,Fac,1=sim; 2=não; 9=ignorado
+FONTE,character,437090,93.01,5,Fac,1=ocorrência policial; 2=hospital; 3=família; 4=outra; 9=ignorado
+NUMEROLOTE,character,1,0,247,Char,NA
+DTINVESTIG,character,423467,90.11,367,Date,NA
+DTCADASTRO,character,173,0.04,365,Date,NA
+ATESTANTE,character,31576,6.72,5,Fac,1=Sim 2=Substituto 3=IML 4=SVO 5=Outros
+STCODIFICA,character,185,0.04,1,Char,NA
+CODIFICADO,character,1,0,2,Char,NA
+VERSAOSIST,character,1,0,5,Char,NA
+VERSAOSCB,character,1408,0.3,4,Char,NA
+FONTEINV,character,423412,90.1,9,Fac,1=Comitê de Morte Materna e/ou Infantil; 2=Visita domiciliar / Entrevista família; 3=Estabelecimento de Saúde / Prontuário; 4=Relacionado com outros bancos de dados; 5=S V O; 6=I M L; 7=Outra fonte; 8=Múltiplas fontes; 9=Ignorado
+DTRECEBIM,character,0,0,288,Date,NA
+ATESTADO,character,0,0,272663,Char,NA
+DTRECORIGA,character,0,0,288,Date,NA
+CAUSAMAT,character,469946,100,6,Char,NA
+ESCMAEAGR1,character,455429,96.91,13,Fac,0=Sem Escolaridade; 1=Fundamental I Incompleto; 2=Fundamental I Completo; 3=Fundamental II Incompleto; 4=Fundamental II Completo; 5=Ensino Médio Incompleto; 6=Ensino Médio Completo; 7=Superior Incompleto; 8=Superior Completo; 9=Ignorado; 10=Fundamental I Incompleto ou Inespecífico; 11=Fundamental II Incompleto ou Inespecífico; 12=Ensino Médio Incompleto ou Inespecífico
+ESCFALAGR1,character,28811,6.13,13,Fac,0=Sem Escolaridade; 1=Fundamental I Incompleto; 2=Fundamental I Completo; 3=Fundamental II Incompleto; 4=Fundamental II Completo; 5=Ensino Médio Incompleto; 6=Ensino Médio Completo; 7=Superior Incompleto; 8=Superior Completo; 9=Ignorado; 10=Fundamental I Incompleto ou Inespecífico; 11=Fundamental II Incompleto ou Inespecífico; 12=Ensino Médio Incompleto ou Inespecífico
+STDOEPIDEM,character,1,0,1,Fac,1=Sim; 0=Não
+STDONOVA,character,0,0,2,Fac,1=Sim; 0=Não
+DIFDATA,character,0,0,368,Char,NA
+NUDIASOBCO,character,456720,97.18,287,Num,NA
+DTCADINV,character,456524,97.14,300,Date,NA
+TPOBITOCOR,character,456524,97.14,9,Fac,"1=Durante a gestação, 2=Durante o abortamento, 3=Após o abortamento , 4=No parto ou até 1 hora após o parto, 5=No puerpério - até 42 dias após o parto, 6=Entre 43 dias e até 1 ano após o parto, 7=A investigação não identificou o momento do óbito, 8=Mais de um ano após o parto , 9=O óbito não ocorreu nas circunstancias anteriores, Branco - Não investigado"
+DTCONINV,character,456731,97.19,339,Date,NA
+FONTES,character,460062,97.89,52,Char,NA
+TPRESGINFO,character,469556,99.91,3,Fac,"1=Não acrescentou; 2=Sim, permitiu o resgate de novas informações; 3=Sim, permitiu a correção de alguma das causas informadas originalmente"
+TPNIVELINV,character,456513,97.14,3,Char,NA
+DTCADINF,character,460062,97.89,290,Date,NA
+MORTEPARTO,character,460062,97.89,4,Fac,1=antes; 2=durante; 3=depois; 9=Ignorado
+DTCONCASO,character,461154,98.13,324,Date,NA
+ALTCAUSA,character,460339,97.95,2,Fac,1=Sim; 2=Não
+CAUSABAS_O,character,188,0.04,4320,Char,NA
+TPPOS,character,469960,100,0,Fac,1=sim; 2=não
+ANO,character,0,0,1,NA,NA
+CO_UF,character,0,0,3,NA,NA
+NO_UF,character,0,0,3,NA,NA

@@ -1,0 +1,17 @@
+base,variavel,classe_importada,n_linhas,n_presentes,pct_presentes,n_ausentes,pct_ausentes,n_distintos
+sim_tratado,DTOBITO_data,Date,469960,469960,100,0,0,365
+sim_tratado,ano_obito,numeric,469960,469960,100,0,0,1
+sim_tratado,mes_obito,numeric,469960,469960,100,0,0,12
+sim_tratado,idade_codigo,character,469960,462297,98.37,7663,1.63,243
+sim_tratado,idade_unidade,character,469960,462297,98.37,7663,1.63,8
+sim_tratado,idade_anos,numeric,469960,461835,98.27,8125,1.73,119
+sim_tratado,faixa_etaria,character,469960,469960,100,0,0,9
+sim_tratado,sexo_tratado,character,469960,469960,100,0,0,3
+sim_tratado,raca_cor_tratada,character,469960,469960,100,0,0,4
+sim_tratado,escolaridade_tratada,character,469960,469960,100,0,0,12
+sim_tratado,local_ocorrencia_tratado,character,469960,469960,100,0,0,6
+sim_tratado,CODMUNOCOR_6,character,469960,469960,100,0,0,1357
+sim_tratado,CODMUNRES_6,character,469960,469960,100,0,0,2474
+sim_tratado,CAUSABAS_padronizada,character,469960,469960,100,0,0,4146
+sim_tratado,NO_UF,character,469960,469960,100,0,0,3
+sim_tratado,CO_UF,character,469960,469960,100,0,0,3

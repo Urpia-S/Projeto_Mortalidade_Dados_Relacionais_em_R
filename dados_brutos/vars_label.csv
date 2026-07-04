@@ -1,0 +1,133 @@
+﻿var,Tipo,Categoria
+ACIDTRAB,Fac,1=sim; 2=não; 9=ignorado
+ALTCAUSA,Fac,1=Sim; 2=Não
+AREARES,Char,
+ASSISTMED,Fac,1=sim; 2=não; 9=ignorado
+ATESTADO,Char,
+ATESTANTE,Fac,1=Sim 2=Substituto 3=IML 4=SVO 5=Outros
+BAIRES,Char,
+CARTORIO,Char,
+CAUSABAS,Char,
+CAUSABAS_O,Char,
+CAUSAMAT,Char,
+CB_PRE,Char,
+CIRCOBITO,Fac,1=acidente; 2=suicídio; 3=homicídio; 4=outros; 9=ignorado
+CIRURGIA,Fac,1=sim; 2=não; 9=ignorado
+CODBAIOCOR,Char,
+CODBAIRES,Char,
+CODCART,Char,
+CODESTAB,Char,
+CODIFICADO,Char,
+CODIGO,Char,
+CODMUNCART,Char,
+CODMUNNATU,Char,
+CODMUNOCOR,Char,
+COMUNSVOIM,Char,
+CONTADOR,Num,
+CRITICA,Char,
+CRM,Char,
+CRSOCOR,Char,
+CRSRES,Char,
+DATANASC,Date,
+DATAOBITO,Date,
+DATAREG,Date,
+DIFDATA,Char,
+DTATESTADO,Date,
+DTCADASTRO,Date,
+DTCADINF,Date,
+DTCADINV,Date,
+DTCONCASO,Date,
+DTCONINV,Date,
+DTINVESTIG,Date,
+DTNASC,Date,
+DTOBITO,Date,
+DTRECEBIM,Date,
+DTRECORIG,Date,
+DTRECORIGA,Date,
+DTREGCART,Date,
+ESC,Fac,1=Nenhuma; 2=de 1 a 3 anos; 3=de 4 a 7 anos; 4=de 8 a 11 anos; 5=12 anos e mais; 9=Ignorado
+ESCFALAGR1,Fac,0=Sem Escolaridade; 1=Fundamental I Incompleto; 2=Fundamental I Completo; 3=Fundamental II Incompleto; 4=Fundamental II Completo; 5=Ensino Médio Incompleto; 6=Ensino Médio Completo; 7=Superior Incompleto; 8=Superior Completo; 9=Ignorado; 10=Fundamental I Incompleto ou Inespecífico; 11=Fundamental II Incompleto ou Inespecífico; 12=Ensino Médio Incompleto ou Inespecífico
+ESCMAE,Fac,1=Nenhuma; 2=de 1 a 3 anos; 3=de 4 a 7 anos; 4=de 8 a 11 anos; 5=12 anos e mais; 9=Ignorado
+ESTABDESCR,Char,
+ESTCIV,Fac,1=Solteiro; 2=Casado; 3=Viúvo; 4=Separado judicialmente/divorciado; 5=União estável; 9=Ignorado
+ESTCIVIL,Fac,1=Solteiro 2=Casado 3=Viúvo 4=Separado judicialmente 5=União consensual ; 9=Ignorado
+ETNIA,Char,
+EXAME,Fac,1=sim; 2=não; 9=ignorado
+EXPDIFDATA,Char,
+FILHMORT,Char,
+FILHVIVOS,Char,
+FONTE,Fac,1=ocorrência policial; 2=hospital; 3=família; 4=outra; 9=ignorado
+FONTEINV,Fac,1=Comitê de Morte Materna e/ou Infantil; 2=Visita domiciliar / Entrevista família; 3=Estabelecimento de Saúde / Prontuário; 4=Relacionado com outros bancos de dados; 5=S V O; 6=I M L; 7=Outra fonte; 8=Múltiplas fontes; 9=Ignorado
+FONTES,Char,
+FONTESINF,Char,
+FONTINFO,Char,
+GESTACAO,Fac,1=Menos de 22 semanas; 2=22 a 27 semanas; 3=28 a 31 semanas; 4=32 a 36 semanas; 5=37 a 41 semanas; 6=42 e + semanas
+GRAVIDEZ,Fac,1=única; 2=dupla; 3=tripla e mais; 9=ignorada
+HORAOBITO,Char,0=0
+IDADE,Char,9=ignorado
+IDADEMAE,Num,
+INSTRMAE,Char,
+INSTRPAI,Char,
+LINHAB,Char,
+LINHAC,Char,
+LINHAD,Char,
+LINHAII,Char,
+LOCACID,Fac,0=Ignorado 1=Via Publica 2=Domicilio 3=Outro 4=Local de trabalho
+LOCOCOR,Fac,1=hospital; 2=outros estabelecimentos de saúde; 3=domicílio; 4=via pública; 5=outros; 6=aldeia indígena; 9=ignorado
+MORTEPARTO,Fac,1=antes; 2=durante; 3=depois; 9=Ignorado
+MUNIOCOR,Char,
+MUNIRES,Char,
+NATURAL,Char,
+NECROPSIA,Fac,1=sim; 2=não; 9=ignorado
+NUDIASINF,Char,
+NUDIASOBCO,Num,
+NUDIASOBIN,Num,
+NUMERODN,Char,
+NUMEROLOTE,Char,
+NUMEXPORT,Char,
+NUMREGCART,Fac,0=Ignorado 1=Sim 2=Não
+OBITOFE2,Fac,0=Ignorado 1=Sim 2=Não
+OBITOGRAV,Fac,1=sim; 2=não; 9=ignorado
+OBITOPARTO,Fac,1=antes; 2=durante; 3=depois; 9=Ignorado
+OBITOPUERP,Fac,"1=Sim, até 42 dias após o parto; 2=Sim, de 43 dias a 1 ano; 3=Não; 9=Ignorado"
+OCUP,Char,
+OCUPACAO,Char,
+OCUPMAE,Char,
+OCUPPAI,Char,
+ORIGEM,Fac,1=Oracle; 2=Banco estadual diponibilizado via FTP; 3=Banco SEADE; 9=Ignorado
+PARTO,Fac,1=vaginal; 2=cesáreo; 9=ignorado
+PESO,Num,
+PESONASC,Char,
+RACACOR,Fac,1=Branca; 2=Preta; 3=Amarela; 4=Parda; 5=Indígena
+REGISTRO,Char,
+SEMAGESTAC,Fac,9=igonorado
+SERIESCMAE,Char,
+STCODIFICA,Char,
+STDOEPIDEM,Fac,1=Sim; 0=Não
+STDONOVA,Fac,1=Sim; 0=Não
+TIPOACID,Fac,0=Ignorado 1=Atropelamento 2=Demais acidentes de transito 3=Queda 4=Afogamento 5=Outros tipos de acidente
+TIPOBITO,Fac,1=Fetal; 2=Não Fetal
+TIPOGRAV,Fac,0=Ignorado 1=Unica 2=Dupla 3=Triplice 4=Mais de 3
+TIPOPARTO,Fac,0=Ignorado 1=Espontaneo 2=Operatorio 3=Forceps 4=Outro
+TIPOVIOL,Fac,0=Ignorado 1=Homicidio 2=Suicidio 3=Acidente 4=Outros tipos de violencia
+TPASSINA,Char,
+TPMORTEOCO,Fac,1=na gravidez; 2=no parto; 3=no abortamento; 4=até 42 dias após o término do parto; 5=de 43 dias a 1 ano após o término da gestação ; 8=não ocorreu nestes períodos; 9=ignorado
+TPNIVELINV,Char,
+TPOBITOCOR,Fac,"1=Durante a gestação, 2=Durante o abortamento, 3=Após o abortamento , 4=No parto ou até 1 hora após o parto, 5=No puerpério - até 42 dias após o parto, 6=Entre 43 dias e até 1 ano após o parto, 7=A investigação não identificou o momento do óbito, 8=Mais de um ano após o parto , 9=O óbito não ocorreu nas circunstancias anteriores, Branco - Não investigado"
+TPPOS,Fac,1=sim; 2=não
+OBITOFE1,Fac,0=Ignorado; 1=Sim; 2=Não
+SEMANGEST,Fac,0=Ignorado; 4=Menos de 21 semanas; 5=22 a 27 semanas; 6=28 a 36 semanas; 7=37 a 41 semanas; 8=42 semanas e mais
+INSTRUCAO,Fac,0=Ignorado; 1=Nenhuma; 2=Primeiro grau; 3=Segundo grau; 4=Superior
+ESCMAE2010,Fac,0=Sem escolaridade; 1=Fundamental I ; 2=Fundamental II ; 3=Médio ; 4=Superior incompleto; 5=Superior completo; 9=Ignorado
+ESCMAEAGR1,Fac,0=Sem Escolaridade; 1=Fundamental I Incompleto; 2=Fundamental I Completo; 3=Fundamental II Incompleto; 4=Fundamental II Completo; 5=Ensino Médio Incompleto; 6=Ensino Médio Completo; 7=Superior Incompleto; 8=Superior Completo; 9=Ignorado; 10=Fundamental I Incompleto ou Inespecífico; 11=Fundamental II Incompleto ou Inespecífico; 12=Ensino Médio Incompleto ou Inespecífico
+SEXO,Fac,1=Homem; 2=Mulher; 0=Ignorado; 9=Ignorado
+ESC2010,Fac,0=Sem escolaridade; 1=Fundamental I ; 2=Fundamental II ; 3=Médio ; 4=Superior incompleto; 5=Superior completo; 9=Ignorado
+QTDFILVIVO,Num,9=NA
+QTDFILMORT,Num,9=NA
+TPRESGINFO,Fac,"1=Não acrescentou; 2=Sim, permitiu o resgate de novas informações; 3=Sim, permitiu a correção de alguma das causas informadas originalmente"
+VERSAOSCB,Char,
+VERSAOSIST,Char,
+CODMUNRES,Char,
+LINHAA,Char,
+SERIESCFAL,Char,
+UFINFORM,Char,

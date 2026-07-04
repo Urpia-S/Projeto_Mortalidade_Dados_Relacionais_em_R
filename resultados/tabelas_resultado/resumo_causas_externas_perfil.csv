@@ -1,0 +1,186 @@
+NO_UF,sexo_tratado,raca_cor_tratada,faixa_etaria,n_obitos,pct_uf
+Bahia,Homem,Negra,15 a 29 anos,4100,32.76
+Bahia,Homem,Negra,30 a 44 anos,2584,20.64
+Bahia,Homem,Negra,45 a 59 anos,1439,11.5
+Bahia,Homem,Negra,60 a 74 anos,729,5.82
+Bahia,Mulher,Negra,75 anos ou mais,437,3.49
+Bahia,Homem,Negra,75 anos ou mais,412,3.29
+Bahia,Mulher,Negra,15 a 29 anos,343,2.74
+Bahia,Mulher,Negra,30 a 44 anos,302,2.41
+Bahia,Homem,Branca,15 a 29 anos,266,2.13
+Bahia,Mulher,Branca,75 anos ou mais,221,1.77
+Bahia,Mulher,Negra,45 a 59 anos,206,1.65
+Bahia,Homem,Branca,30 a 44 anos,179,1.43
+Bahia,Mulher,Negra,60 a 74 anos,162,1.29
+Bahia,Homem,Branca,60 a 74 anos,153,1.22
+Bahia,Homem,Branca,45 a 59 anos,134,1.07
+Bahia,Homem,Branca,75 anos ou mais,130,1.04
+Bahia,Homem,Negra,5 a 14 anos,96,0.77
+Bahia,Mulher,Branca,60 a 74 anos,55,0.44
+Bahia,Homem,Não declarado/ignorado,15 a 29 anos,50,0.4
+Bahia,Mulher,Negra,5 a 14 anos,48,0.38
+Bahia,Homem,Negra,1 a 4 anos,37,0.3
+Bahia,Mulher,Branca,45 a 59 anos,37,0.3
+Bahia,Mulher,Branca,30 a 44 anos,36,0.29
+Bahia,Mulher,Branca,15 a 29 anos,34,0.27
+Bahia,Homem,Não declarado/ignorado,30 a 44 anos,31,0.25
+Bahia,Homem,Não declarado/ignorado,Ignorada,29,0.23
+Bahia,Mulher,Negra,1 a 4 anos,29,0.23
+Bahia,Homem,Não declarado/ignorado,45 a 59 anos,28,0.22
+Bahia,Homem,Negra,Menor de 1 ano,23,0.18
+Bahia,Homem,Negra,Ignorada,21,0.17
+Bahia,Mulher,Não declarado/ignorado,75 anos ou mais,18,0.14
+Bahia,Homem,Não declarado/ignorado,60 a 74 anos,16,0.13
+Bahia,Homem,Outras,15 a 29 anos,15,0.12
+Bahia,Mulher,Negra,Menor de 1 ano,13,0.1
+Bahia,Mulher,Outras,75 anos ou mais,11,0.09
+Bahia,Homem,Não declarado/ignorado,75 anos ou mais,9,0.07
+Bahia,Mulher,Não declarado/ignorado,30 a 44 anos,8,0.06
+Bahia,Homem,Branca,1 a 4 anos,7,0.06
+Bahia,Homem,Branca,5 a 14 anos,7,0.06
+Bahia,Homem,Outras,30 a 44 anos,7,0.06
+Bahia,Ignorado,Não declarado/ignorado,Ignorada,6,0.05
+Bahia,Mulher,Branca,Menor de 1 ano,6,0.05
+Bahia,Homem,Outras,60 a 74 anos,5,0.04
+Bahia,Homem,Outras,75 anos ou mais,4,0.03
+Bahia,Mulher,Branca,5 a 14 anos,4,0.03
+Bahia,Homem,Outras,45 a 59 anos,3,0.02
+Bahia,Mulher,Não declarado/ignorado,45 a 59 anos,3,0.02
+Bahia,Mulher,Não declarado/ignorado,Ignorada,3,0.02
+Bahia,Mulher,Outras,15 a 29 anos,3,0.02
+Bahia,Homem,Não declarado/ignorado,5 a 14 anos,2,0.02
+Bahia,Mulher,Branca,1 a 4 anos,2,0.02
+Bahia,Mulher,Não declarado/ignorado,60 a 74 anos,2,0.02
+Bahia,Homem,Branca,Ignorada,1,0.01
+Bahia,Homem,Outras,1 a 4 anos,1,0.01
+Bahia,Homem,Outras,5 a 14 anos,1,0.01
+Bahia,Ignorado,Branca,60 a 74 anos,1,0.01
+Bahia,Ignorado,Negra,Ignorada,1,0.01
+Bahia,Ignorado,Outras,Ignorada,1,0.01
+Bahia,Mulher,Negra,Ignorada,1,0.01
+Bahia,Mulher,Não declarado/ignorado,1 a 4 anos,1,0.01
+Bahia,Mulher,Não declarado/ignorado,5 a 14 anos,1,0.01
+Bahia,Mulher,Outras,30 a 44 anos,1,0.01
+Bahia,Mulher,Outras,45 a 59 anos,1,0.01
+Bahia,Mulher,Outras,5 a 14 anos,1,0.01
+Santa Catarina,Homem,Branca,30 a 44 anos,720,15.73
+Santa Catarina,Homem,Branca,45 a 59 anos,671,14.66
+Santa Catarina,Homem,Branca,15 a 29 anos,571,12.48
+Santa Catarina,Homem,Branca,60 a 74 anos,459,10.03
+Santa Catarina,Mulher,Branca,75 anos ou mais,404,8.83
+Santa Catarina,Homem,Branca,75 anos ou mais,297,6.49
+Santa Catarina,Homem,Negra,15 a 29 anos,214,4.68
+Santa Catarina,Homem,Negra,30 a 44 anos,175,3.82
+Santa Catarina,Mulher,Branca,30 a 44 anos,160,3.5
+Santa Catarina,Mulher,Branca,45 a 59 anos,159,3.47
+Santa Catarina,Mulher,Branca,60 a 74 anos,159,3.47
+Santa Catarina,Mulher,Branca,15 a 29 anos,144,3.15
+Santa Catarina,Homem,Negra,45 a 59 anos,95,2.08
+Santa Catarina,Homem,Negra,60 a 74 anos,49,1.07
+Santa Catarina,Mulher,Negra,30 a 44 anos,39,0.85
+Santa Catarina,Homem,Branca,5 a 14 anos,33,0.72
+Santa Catarina,Mulher,Negra,15 a 29 anos,21,0.46
+Santa Catarina,Mulher,Negra,45 a 59 anos,20,0.44
+Santa Catarina,Homem,Branca,Menor de 1 ano,17,0.37
+Santa Catarina,Homem,Branca,1 a 4 anos,16,0.35
+Santa Catarina,Homem,Negra,75 anos ou mais,15,0.33
+Santa Catarina,Mulher,Negra,75 anos ou mais,15,0.33
+Santa Catarina,Mulher,Branca,1 a 4 anos,12,0.26
+Santa Catarina,Mulher,Branca,5 a 14 anos,12,0.26
+Santa Catarina,Mulher,Negra,60 a 74 anos,11,0.24
+Santa Catarina,Mulher,Branca,Menor de 1 ano,10,0.22
+Santa Catarina,Homem,Negra,5 a 14 anos,8,0.17
+Santa Catarina,Mulher,Negra,1 a 4 anos,6,0.13
+Santa Catarina,Homem,Não declarado/ignorado,Ignorada,5,0.11
+Santa Catarina,Mulher,Outras,15 a 29 anos,5,0.11
+Santa Catarina,Homem,Branca,Ignorada,4,0.09
+Santa Catarina,Homem,Negra,Menor de 1 ano,4,0.09
+Santa Catarina,Homem,Não declarado/ignorado,15 a 29 anos,4,0.09
+Santa Catarina,Homem,Não declarado/ignorado,45 a 59 anos,4,0.09
+Santa Catarina,Homem,Não declarado/ignorado,30 a 44 anos,3,0.07
+Santa Catarina,Homem,Outras,15 a 29 anos,3,0.07
+Santa Catarina,Homem,Outras,45 a 59 anos,3,0.07
+Santa Catarina,Mulher,Negra,Menor de 1 ano,3,0.07
+Santa Catarina,Mulher,Outras,75 anos ou mais,3,0.07
+Santa Catarina,Homem,Negra,1 a 4 anos,2,0.04
+Santa Catarina,Homem,Não declarado/ignorado,75 anos ou mais,2,0.04
+Santa Catarina,Homem,Outras,60 a 74 anos,2,0.04
+Santa Catarina,Homem,Outras,75 anos ou mais,2,0.04
+Santa Catarina,Mulher,Negra,5 a 14 anos,2,0.04
+Santa Catarina,Mulher,Não declarado/ignorado,15 a 29 anos,2,0.04
+Santa Catarina,Mulher,Não declarado/ignorado,45 a 59 anos,2,0.04
+Santa Catarina,Mulher,Não declarado/ignorado,60 a 74 anos,2,0.04
+Santa Catarina,Mulher,Não declarado/ignorado,75 anos ou mais,2,0.04
+Santa Catarina,Mulher,Outras,30 a 44 anos,2,0.04
+Santa Catarina,Homem,Negra,Ignorada,1,0.02
+Santa Catarina,Homem,Outras,30 a 44 anos,1,0.02
+Santa Catarina,Ignorado,Não declarado/ignorado,Ignorada,1,0.02
+Santa Catarina,Mulher,Não declarado/ignorado,Ignorada,1,0.02
+São Paulo,Homem,Branca,30 a 44 anos,2268,9.89
+São Paulo,Mulher,Branca,75 anos ou mais,2266,9.88
+São Paulo,Homem,Branca,45 a 59 anos,2073,9.04
+São Paulo,Homem,Negra,30 a 44 anos,1981,8.64
+São Paulo,Homem,Branca,60 a 74 anos,1825,7.96
+São Paulo,Homem,Branca,75 anos ou mais,1780,7.76
+São Paulo,Homem,Negra,15 a 29 anos,1774,7.73
+São Paulo,Homem,Branca,15 a 29 anos,1690,7.37
+São Paulo,Homem,Negra,45 a 59 anos,1382,6.03
+São Paulo,Homem,Negra,60 a 74 anos,781,3.41
+São Paulo,Mulher,Branca,60 a 74 anos,726,3.17
+São Paulo,Mulher,Branca,30 a 44 anos,488,2.13
+São Paulo,Mulher,Branca,45 a 59 anos,452,1.97
+São Paulo,Homem,Negra,75 anos ou mais,409,1.78
+São Paulo,Mulher,Negra,75 anos ou mais,391,1.7
+São Paulo,Mulher,Branca,15 a 29 anos,363,1.58
+São Paulo,Mulher,Negra,30 a 44 anos,295,1.29
+São Paulo,Mulher,Negra,15 a 29 anos,288,1.26
+São Paulo,Mulher,Negra,60 a 74 anos,282,1.23
+São Paulo,Mulher,Negra,45 a 59 anos,234,1.02
+São Paulo,Mulher,Outras,75 anos ou mais,88,0.38
+São Paulo,Homem,Outras,75 anos ou mais,85,0.37
+São Paulo,Homem,Branca,5 a 14 anos,75,0.33
+São Paulo,Homem,Negra,5 a 14 anos,68,0.3
+São Paulo,Mulher,Branca,Menor de 1 ano,68,0.3
+São Paulo,Homem,Branca,1 a 4 anos,67,0.29
+São Paulo,Homem,Branca,Menor de 1 ano,65,0.28
+São Paulo,Homem,Negra,Ignorada,57,0.25
+São Paulo,Mulher,Branca,5 a 14 anos,54,0.24
+São Paulo,Homem,Negra,Menor de 1 ano,47,0.2
+São Paulo,Mulher,Branca,1 a 4 anos,44,0.19
+São Paulo,Homem,Branca,Ignorada,42,0.18
+São Paulo,Homem,Outras,60 a 74 anos,40,0.17
+São Paulo,Mulher,Negra,5 a 14 anos,39,0.17
+São Paulo,Homem,Não declarado/ignorado,30 a 44 anos,35,0.15
+São Paulo,Homem,Negra,1 a 4 anos,32,0.14
+São Paulo,Mulher,Negra,Menor de 1 ano,25,0.11
+São Paulo,Homem,Não declarado/ignorado,60 a 74 anos,22,0.1
+São Paulo,Homem,Outras,45 a 59 anos,22,0.1
+São Paulo,Mulher,Não declarado/ignorado,75 anos ou mais,20,0.09
+São Paulo,Homem,Não declarado/ignorado,15 a 29 anos,18,0.08
+São Paulo,Homem,Não declarado/ignorado,45 a 59 anos,18,0.08
+São Paulo,Homem,Não declarado/ignorado,Ignorada,17,0.07
+São Paulo,Mulher,Negra,1 a 4 anos,17,0.07
+São Paulo,Homem,Não declarado/ignorado,75 anos ou mais,13,0.06
+São Paulo,Homem,Outras,30 a 44 anos,13,0.06
+São Paulo,Mulher,Outras,60 a 74 anos,13,0.06
+São Paulo,Ignorado,Não declarado/ignorado,Ignorada,10,0.04
+São Paulo,Homem,Outras,15 a 29 anos,7,0.03
+São Paulo,Mulher,Não declarado/ignorado,15 a 29 anos,7,0.03
+São Paulo,Mulher,Outras,15 a 29 anos,7,0.03
+São Paulo,Mulher,Negra,Ignorada,6,0.03
+São Paulo,Mulher,Outras,45 a 59 anos,6,0.03
+São Paulo,Mulher,Não declarado/ignorado,60 a 74 anos,5,0.02
+São Paulo,Homem,Não declarado/ignorado,5 a 14 anos,4,0.02
+São Paulo,Mulher,Branca,Ignorada,4,0.02
+São Paulo,Mulher,Não declarado/ignorado,45 a 59 anos,4,0.02
+São Paulo,Mulher,Outras,30 a 44 anos,4,0.02
+São Paulo,Mulher,Não declarado/ignorado,30 a 44 anos,3,0.01
+São Paulo,Mulher,Não declarado/ignorado,5 a 14 anos,3,0.01
+São Paulo,Mulher,Não declarado/ignorado,Menor de 1 ano,3,0.01
+São Paulo,Homem,Não declarado/ignorado,Menor de 1 ano,2,0.01
+São Paulo,Homem,Outras,Ignorada,2,0.01
+São Paulo,Mulher,Não declarado/ignorado,Ignorada,2,0.01
+São Paulo,Homem,Não declarado/ignorado,1 a 4 anos,1,0
+São Paulo,Homem,Outras,5 a 14 anos,1,0
+São Paulo,Ignorado,Não declarado/ignorado,15 a 29 anos,1,0
+São Paulo,Mulher,Outras,Menor de 1 ano,1,0

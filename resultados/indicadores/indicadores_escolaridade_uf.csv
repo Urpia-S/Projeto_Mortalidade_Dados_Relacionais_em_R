@@ -1,0 +1,35 @@
+NO_UF,escolaridade_tratada,n_obitos,pct_uf
+Bahia,Fundamental I,24483,25
+Bahia,Sem escolaridade,22519,22.99
+Bahia,Fundamental II,13295,13.58
+Bahia,Ignorado,12587,12.85
+Bahia,Médio,12541,12.81
+Bahia,Não informado,8548,8.73
+Bahia,Superior completo,2961,3.02
+Bahia,Superior incompleto,567,0.58
+Bahia,1 a 3 anos,229,0.23
+Bahia,4 a 7 anos,116,0.12
+Bahia,8 a 11 anos,49,0.05
+Bahia,12 anos e mais,35,0.04
+Santa Catarina,Fundamental I,20395,43.63
+Santa Catarina,Fundamental II,7812,16.71
+Santa Catarina,Médio,6630,14.18
+Santa Catarina,Sem escolaridade,3282,7.02
+Santa Catarina,Ignorado,2704,5.78
+Santa Catarina,Não informado,2697,5.77
+Santa Catarina,Superior completo,2613,5.59
+Santa Catarina,Superior incompleto,609,1.3
+Santa Catarina,12 anos e mais,3,0.01
+Santa Catarina,1 a 3 anos,1,0
+São Paulo,Fundamental I,112570,34.61
+São Paulo,Médio,56538,17.38
+São Paulo,Fundamental II,51330,15.78
+São Paulo,Ignorado,31129,9.57
+São Paulo,Sem escolaridade,28949,8.9
+São Paulo,Superior completo,24281,7.46
+São Paulo,Não informado,16106,4.95
+São Paulo,Superior incompleto,3991,1.23
+São Paulo,1 a 3 anos,194,0.06
+São Paulo,4 a 7 anos,120,0.04
+São Paulo,8 a 11 anos,49,0.02
+São Paulo,12 anos e mais,27,0.01

@@ -1,0 +1,6 @@
+validacao,status,registros_afetados,detalhe
+Integridade do join,Sucesso: join preservou o número de linhas,0,Linhas antes: 469960; linhas depois: 469960; diferença: 0.
+Pareamento municipal - Ocorrência,Falha parcial: há códigos não encontrados na tabela de municípios,4,"469956 de 469960 registros pareados (100%); 4 com código, mas sem correspondência; 0 sem código."
+Pareamento municipal - Residência,Falha parcial: há códigos não encontrados na tabela de municípios,639,"469321 de 469960 registros pareados (99.86%); 639 com código, mas sem correspondência; 0 sem código."
+Comparação UF SIM x geos.csv,Sucesso: totais por UF compatíveis,0,3 UF(s) compatíveis; 0 UF(s) divergentes; 0 UF(s) não encontradas.
+Unicidade da chave municipal IBGE de 6 dígitos,Sucesso: nenhuma chave duplicada,0,0 linha(s) na tabela de chaves duplicadas.

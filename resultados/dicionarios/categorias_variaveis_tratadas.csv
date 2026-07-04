@@ -1,0 +1,35 @@
+variavel,categoria,n,pct
+escolaridade_tratada,Fundamental I,157448,33.5
+escolaridade_tratada,Médio,75709,16.11
+escolaridade_tratada,Fundamental II,72437,15.41
+escolaridade_tratada,Sem escolaridade,54750,11.65
+escolaridade_tratada,Ignorado,46420,9.88
+escolaridade_tratada,Superior completo,29855,6.35
+escolaridade_tratada,Não informado,27351,5.82
+escolaridade_tratada,Superior incompleto,5167,1.1
+escolaridade_tratada,1 a 3 anos,424,0.09
+escolaridade_tratada,4 a 7 anos,236,0.05
+escolaridade_tratada,8 a 11 anos,98,0.02
+escolaridade_tratada,12 anos e mais,65,0.01
+faixa_etaria,75 anos ou mais,200454,42.65
+faixa_etaria,60 a 74 anos,134133,28.54
+faixa_etaria,45 a 59 anos,67490,14.36
+faixa_etaria,30 a 44 anos,30970,6.59
+faixa_etaria,15 a 29 anos,16561,3.52
+faixa_etaria,Menor de 1 ano,8774,1.87
+faixa_etaria,Ignorada,8125,1.73
+faixa_etaria,5 a 14 anos,1976,0.42
+faixa_etaria,1 a 4 anos,1477,0.31
+local_ocorrencia_tratado,Hospital,322467,68.62
+local_ocorrencia_tratado,Domicílio,87248,18.56
+local_ocorrencia_tratado,Outros estabelecimentos de saúde,33128,7.05
+local_ocorrencia_tratado,Outros,14516,3.09
+local_ocorrencia_tratado,Via pública,12383,2.63
+local_ocorrencia_tratado,Ignorado,218,0.05
+raca_cor_tratada,Branca,281753,59.95
+raca_cor_tratada,Negra,168658,35.89
+raca_cor_tratada,Não declarado/ignorado,13999,2.98
+raca_cor_tratada,Outras,5550,1.18
+sexo_tratado,Homem,253659,53.97
+sexo_tratado,Mulher,215960,45.95
+sexo_tratado,Ignorado,341,0.07

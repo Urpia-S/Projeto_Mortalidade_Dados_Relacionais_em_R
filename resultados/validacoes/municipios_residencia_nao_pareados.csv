@@ -1,0 +1,13 @@
+NO_UF,CO_UF,CO_UF_RES_INFERIDA,CODMUNRES,CODMUNRES_6,n_registros,problema,observacao
+São Paulo,35,35,350000,350000,375,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+Bahia,29,29,290000,290000,231,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+Santa Catarina,42,42,420000,420000,21,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+Bahia,29,31,310000,310000,2,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+Bahia,29,35,350000,350000,2,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+São Paulo,35,32,320000,320000,2,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+Bahia,29,12,120000,120000,1,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+São Paulo,35,15,150000,150000,1,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+São Paulo,35,26,260000,260000,1,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+São Paulo,35,28,280000,280000,1,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+São Paulo,35,31,310000,310000,1,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
+São Paulo,35,42,420000,420000,1,Código de município de residência não encontrado em municipios_ibge.csv,"NO_UF e CO_UF representam UF de ocorrência, não necessariamente UF de residência"
